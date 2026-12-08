@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="GYM.BLL/GYM.BLL.csproj" />
+  <Project Path="GYM.DataAccessLayer/GYM.DataAccessLayer.csproj" />
+  <Project Path="GYM/GYM.csproj" />
+</Solution>
